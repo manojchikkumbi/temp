@@ -1,14 +1,10 @@
 import sys
 
-def main():
-    if len(sys.argv) != 2:
-        print("Usage: python app.py <temperature_in_celsius>")
-        sys.exit(1)
-
+if len(sys.argv) == 2:
     celsius = float(sys.argv[1])
-    fahrenheit = (celsius * 9 / 5) + 32
+else:
+    celsius = 25
 
-    print(f"Temperature in Fahrenheit: {fahrenheit}")
-
-if __name__ == "__main__":
-    main()
+fahrenheit = (celsius * 9/5) + 32
+print("Celsius:", celsius)
+print("Fahrenheit:", fahrenheit)
